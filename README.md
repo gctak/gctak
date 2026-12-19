@@ -70,6 +70,9 @@ Here's the boring part.
   <a href="https://open.spotify.com/user/fuj18chcpxzo0mqzikoekvgdb?si=64c0e58439e14c18">
     <img src="https://img.icons8.com/?size=100&id=WqbHQ1d7sdKN&format=png&color=000000" alt="Spotify" width="50 height="50">
   </a>
+  <a href="https://www.rottentomatoes.com/profiles/user/8aKTVps6QfPJTgVCJxFj2Iqah77cJkTwvS3KsGwsxxcAKt1Bhk9tD3HEEcnbuR9sb8IL5SQQcE6SgeU3nHaBhmYSKnhoXh7VHK2FW9foAIdv?tab=reviews">
+    <img src="https://cdn.simpleicons.org/rottentomatoes/FA320A" width="50" height="50" alt="Rotten Tomatoes"/>
+  </a>
 </div>
 
 <hr>
